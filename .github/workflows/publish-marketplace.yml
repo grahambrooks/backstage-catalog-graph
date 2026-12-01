@@ -35,7 +35,7 @@ jobs:
         if: inputs.target == 'jetbrains'
         with:
           distribution: temurin
-          java-version: 21
+          java-version: 25
 
       - uses: gradle/actions/setup-gradle@0723195856401067f7a2779048b490ace7a47d7c # v5.0.2
         if: inputs.target == 'jetbrains'
@@ -53,7 +53,7 @@ jobs:
       - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
         if: inputs.target == 'vscode'
         with:
-          node-version: 24
+          node-version: 26
           cache: npm
           cache-dependency-path: editors/vscode/package-lock.json
 
